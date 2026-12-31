@@ -1,1 +1,1 @@
-we are leaning git from ubuntu
+we are leaning git from ubuntu server
